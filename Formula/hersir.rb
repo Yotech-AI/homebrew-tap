@@ -10,8 +10,8 @@
 class Hersir < Formula
   desc "Talk to one Chief that runs a team of AI coding agents through your board"
   homepage "https://hersir.dev"
-  url "https://github.com/Yotech-AI/hersir/releases/download/v0.30.0/hersir-0.30.0-macos-arm64.tar.gz"
-  sha256 "51acbef59711b72b7038014e7269ae385b33853b43b9e4d6607638f2ef4098fe"
+  url "https://github.com/Yotech-AI/hersir/releases/download/v0.31.0/hersir-0.31.0-macos-arm64.tar.gz"
+  sha256 "5a4b9832b327f86598cf627e16a6b29d34186c3b002185d7ac3e2bb78805ebd8"
   license "Apache-2.0"
 
   livecheck do
